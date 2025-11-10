@@ -1,0 +1,9 @@
+bin/ 
+obj/ 
+Assets/dataset-resized/ 
+TrashModel.zip 
+MyMLApp/Assets/dataset-resized/
+MyMLApp/Assets/dataset-resized/
+MyMLApp/bin/
+MyMLApp/obj/
+TrashModel.zip
